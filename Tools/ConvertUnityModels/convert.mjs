@@ -270,11 +270,11 @@ async function createTexture(file) {
   const canvas = createCanvas(image.width, image.height);
   const context = canvas.getContext('2d');
 
-  // glTF texture coordinates start at the top-left, while the FBX/Three
-  // texture pipeline uses bottom-left coordinates. Flip the source image once
-  // while embedding it so the exported UVs sample the artwork correctly.
-  context.translate(0, image.height);
-  context.scale(1, -1);
+  // These FBX atlases are horizontally mirrored relative to the UVs exported
+  // by the loader. Flip U once while embedding the image so skin, armor, and
+  // hair sample the correct atlas regions. V is already in glTF orientation.
+  context.translate(image.width, 0);
+  context.scale(-1, 1);
   context.drawImage(image, 0, 0);
 
   const texture = new THREE.CanvasTexture(canvas);

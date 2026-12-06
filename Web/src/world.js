@@ -207,7 +207,7 @@ export function createWorld(scene) {
   scene.background = new THREE.Color(0x0b1c2a);
   scene.fog = new THREE.FogExp2(0x0b1c2a, 0.018);
 
-  const hemisphere = new THREE.HemisphereLight(0x9fc7e8, 0x1c2a20, 2.0);
+  const hemisphere = new THREE.HemisphereLight(0xc7d7e8, 0x39414a, 1.8);
   scene.add(hemisphere);
 
   const sun = new THREE.DirectionalLight(0xffe3b0, 3.2);

@@ -723,9 +723,10 @@ if (new URLSearchParams(window.location.search).has('debug')) {
     face: (x, z) => {
       if (player) player.root.rotation.y = Math.atan2(x - player.position.x, z - player.position.z);
     },
-    setCamera: (yaw, pitch = 0.24) => {
+    setCamera: (yaw, pitch = 0.24, distance = cameraDistance) => {
       cameraYaw = yaw;
       cameraPitch = pitch;
+      cameraDistance = distance;
     },
     attack: (index = 0) => {
       if (player) player.attackCooldown = 0;

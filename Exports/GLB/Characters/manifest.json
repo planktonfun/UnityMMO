@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:46:47.422Z",
+  "generatedAt": "2026-12-06T15:12:47.821Z",
   "generator": "Tools/ConvertUnityModels/convert.mjs",
   "sourceRepository": "https://github.com/liuhaopen/UnityMMO-Resource.git",
   "sourceCommit": "4cff5019fb05532a15d2e21c8dbeb18feb6bd9d2",
@@ -18,7 +18,7 @@
       "embeddedTexture": {
         "name": "model_body_1100.png",
         "mimeType": "image/png",
-        "bytes": 128517
+        "bytes": 128628
       },
       "animationNote": "Shared boy animation set (model_clothe_1100)",
       "animationSources": [
@@ -96,8 +96,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 525,
-      "bytes": 9570132,
-      "sha256": "e15d06ce8c69a322c2cc9292a7bcf7f2279ba4ce56f47e103172677c88503322",
+      "bytes": 9570240,
+      "sha256": "9e124359cb5188d91e0806e91d1179b0c0c1aa624732a6ef2133c245ee3226c3",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -112,7 +112,7 @@
       "embeddedTexture": {
         "name": "model_body_1101.png",
         "mimeType": "image/png",
-        "bytes": 126346
+        "bytes": 126611
       },
       "animationNote": "Shared boy animation set (model_clothe_1100)",
       "animationSources": [
@@ -190,8 +190,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3255,
-      "bytes": 6037484,
-      "sha256": "97923557894f3837c9ba43dd70b9963f91a2d2723b18b191f2f5e9cdea3d4ec6",
+      "bytes": 6037748,
+      "sha256": "497b50e4a796cde82f91eb1272b2de11e624313d6bbb01b4180b6a8431d66d44",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -206,7 +206,7 @@
       "embeddedTexture": {
         "name": "model_body_1200.png",
         "mimeType": "image/png",
-        "bytes": 120746
+        "bytes": 120694
       },
       "animationNote": "Shared girl animation set (model_clothe_1200)",
       "animationSources": [
@@ -284,8 +284,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3,
-      "bytes": 10463536,
-      "sha256": "4959d8ea515f23e9e5b1a0fcd3badbd8c85016ff7d5d4c456671f6e3ed75e170",
+      "bytes": 10463484,
+      "sha256": "747ce728807d1d8ebae8e9dd899ec27c6a51100ef06c683805be5c4397d7833f",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -300,7 +300,7 @@
       "embeddedTexture": {
         "name": "model_body_1201.png",
         "mimeType": "image/png",
-        "bytes": 126546
+        "bytes": 126669
       },
       "animationNote": "Shared girl animation set (model_clothe_1200)",
       "animationSources": [
@@ -378,8 +378,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3258,
-      "bytes": 6251660,
-      "sha256": "7b1a8d3b700c98d8b44ee6b9ccfe20242562e14d699bb96be6909f17855eb2a1",
+      "bytes": 6251784,
+      "sha256": "7dbe65ea7186b6db49a1504c1e0918b5901703bdf5f8489826f8a784b0ca1610",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -394,7 +394,7 @@
       "embeddedTexture": {
         "name": "model_hair_1100.png",
         "mimeType": "image/png",
-        "bytes": 104882
+        "bytes": 104529
       },
       "animationNote": "Hair animation set",
       "animationSources": [
@@ -410,8 +410,8 @@
         "show"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 438568,
-      "sha256": "f2efcebc658e88484ddfead2e8bdf8b963e9e4ddd5f54ca9edf29c4526271ec5",
+      "bytes": 438216,
+      "sha256": "1a5cdf8ef025187e7dc70d93b31838329025f24007e6f596139004c20883bb09",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -426,14 +426,14 @@
       "embeddedTexture": {
         "name": "model_hair_1101.png",
         "mimeType": "image/png",
-        "bytes": 85427
+        "bytes": 85710
       },
       "animationNote": "No matching hair animation files in the source repository",
       "animationSources": [],
       "animations": [],
       "droppedAnimationTracks": 0,
-      "bytes": 160508,
-      "sha256": "76fba90825a1357e8f0fa4eb4f0e60735cbe9bb4db5797767b51329382e32187",
+      "bytes": 160792,
+      "sha256": "db4185b34af72d7b9cfbb6ff504ef66e73a582735b63aeda32cc5b0192afe723",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -448,7 +448,7 @@
       "embeddedTexture": {
         "name": "model_hair_1200.png",
         "mimeType": "image/png",
-        "bytes": 95517
+        "bytes": 96043
       },
       "animationNote": "Hair animation set",
       "animationSources": [
@@ -464,8 +464,8 @@
         "show"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 379572,
-      "sha256": "8705b0098b108dd573007577675fb2ffa8d21c2f8034989b1fc9a0f65275a505",
+      "bytes": 380096,
+      "sha256": "7b282e7685731008b072cc61a3374df9b7ca98d84e695b82b5ade99b50cd5bb3",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -480,14 +480,14 @@
       "embeddedTexture": {
         "name": "model_hair_1201.png",
         "mimeType": "image/png",
-        "bytes": 112673
+        "bytes": 112535
       },
       "animationNote": "No matching hair animation files in the source repository",
       "animationSources": [],
       "animations": [],
       "droppedAnimationTracks": 0,
-      "bytes": 228204,
-      "sha256": "05bcf9327c3ca06da8a02e2e2b484cee1f03dd133a1dcb205f0215dd4f09812e",
+      "bytes": 228064,
+      "sha256": "d8f2c3abd363806be139454691bac529212b491bee0f90b0796ce8a76ef6a598",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -502,7 +502,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2000.png",
         "mimeType": "image/png",
-        "bytes": 119120
+        "bytes": 119005
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -526,8 +526,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1329620,
-      "sha256": "9e807465666fce9d85d5f41778c4f036f38d0f6c1f57d7141a4a571b39e9abe6",
+      "bytes": 1329508,
+      "sha256": "23cfa332e09bae5c8dea7cdaef712cde2ca5772c16b7b18d173aba55f51a0af5",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -542,7 +542,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2001.png",
         "mimeType": "image/png",
-        "bytes": 24741
+        "bytes": 24705
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -566,8 +566,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 445240,
-      "sha256": "79ad130f761a81d3e74e8fff72aa11a5cf836db6d2f7a97a888e84748843cc8b",
+      "bytes": 445204,
+      "sha256": "c30feab07a8510c9d2740e36dea88801f951d4e3a80e8b87858ceb8532748c9c",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -582,7 +582,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2002.png",
         "mimeType": "image/png",
-        "bytes": 121874
+        "bytes": 122008
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -606,8 +606,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1186420,
-      "sha256": "a2a0c97b3382ffde450950fdca4893d59883bc0871c33caeaccd4447d21908d4",
+      "bytes": 1186552,
+      "sha256": "e03133e2deb2830d89cbe903f594dd4b8500989a98c0f2699da53d556f8d193d",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -622,7 +622,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2003.png",
         "mimeType": "image/png",
-        "bytes": 142119
+        "bytes": 142278
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -646,8 +646,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 2457208,
-      "sha256": "c9a2f3291352e7c18731fc2be6b4cd8f504f8e9a2ffb95fb2b44a5986f285384",
+      "bytes": 2457368,
+      "sha256": "4320310a7b9e4beb4d8ce925071b3dc230495e51e902311b7253ad817db93f2e",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -662,7 +662,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2004.png",
         "mimeType": "image/png",
-        "bytes": 124020
+        "bytes": 123886
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -686,8 +686,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1423868,
-      "sha256": "2e36d018cc4a9b027e0df8783ca5346f758c894526f254c265037c611e0208c1",
+      "bytes": 1423736,
+      "sha256": "1eabc12405235101ca845fa8c3cf3d76553960f0f1657eea0e07554fa88b861a",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -702,7 +702,7 @@
       "embeddedTexture": {
         "name": "model_clothe_2005.png",
         "mimeType": "image/png",
-        "bytes": 148105
+        "bytes": 148038
       },
       "animationNote": "Monster animation set",
       "animationSources": [
@@ -726,8 +726,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 2587148,
-      "sha256": "8ef62eb2bdfd3bef959ea2ca7d474b06ccd6688a7e89083d119824dd0368866b",
+      "bytes": 2587080,
+      "sha256": "5d095002b5ca75724a92aa6354ce7e42fba396389819603ed7eeae4a76e0fb05",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -742,7 +742,7 @@
       "embeddedTexture": {
         "name": "model_clothe_3000.png",
         "mimeType": "image/png",
-        "bytes": 122935
+        "bytes": 122943
       },
       "animationNote": "NPC animation set",
       "animationSources": [
@@ -756,8 +756,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1174472,
-      "sha256": "b666fc04345a318fe6fb000071cd80618f8b14c4e5d34f3ebd8cd0a9fa0ebfcf",
+      "bytes": 1174480,
+      "sha256": "5e5665d3dc711acdebf14169628f51a4f7d80c4ac896ab6b068ff6f6fbe4e4ab",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -772,7 +772,7 @@
       "embeddedTexture": {
         "name": "model_clothe_3001.png",
         "mimeType": "image/png",
-        "bytes": 123718
+        "bytes": 123810
       },
       "animationNote": "NPC animation set",
       "animationSources": [
@@ -786,8 +786,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 882848,
-      "sha256": "02025bfe4cd4b5fc948aba0ec4e1191dcff90a66a76ed365e0f2922795be19b2",
+      "bytes": 882940,
+      "sha256": "06089ddc58d0edfbc8832f670a7a40f9775fe2d6c0e33423383c5209ce2a56d3",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -802,7 +802,7 @@
       "embeddedTexture": {
         "name": "model_clothe_3002.png",
         "mimeType": "image/png",
-        "bytes": 112175
+        "bytes": 112226
       },
       "animationNote": "NPC animation set",
       "animationSources": [
@@ -816,8 +816,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 21,
-      "bytes": 1223724,
-      "sha256": "3b3e87917eaac4e4300b2d0763120cc62ea30c27f5ec204fad28b6d62e78018a",
+      "bytes": 1223776,
+      "sha256": "ee542ff9851c5111080d5b389fa9cfff01c4e00dbc94b81c353ab459b7738d8f",
       "validation": {
         "errors": 0,
         "warnings": 0,
