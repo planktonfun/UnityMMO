@@ -1,0 +1,14 @@
+{
+  "name": "unitymmo-web-offline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline browser demo for UnityMMO using the converted GLB assets.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}

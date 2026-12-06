@@ -10,6 +10,20 @@
 后端:  
 参考项目：[SkynetMMO](https://github.com/liuhaopen/SkynetMMO "SkynetMMO")  
 
+## Offline browser demo
+
+A standalone Three.js version of the game is available in [`Web/`](Web/README.md).
+It uses the converted GLB files in `Exports/GLB/Characters` and runs without the
+Unity client, Skynet backend, or any network service.
+
+```bash
+cd Web
+npm install
+npm start
+```
+
+Then open <http://localhost:4173>.
+
 # Status & Prerequisites
 ```
 Unity version: 2019.4.28f1

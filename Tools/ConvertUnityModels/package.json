@@ -1,0 +1,16 @@
+{
+  "name": "unitymmo-fbx-to-glb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert UnityMMO character, monster, and NPC FBX assets to animated GLB files.",
+  "scripts": {
+    "convert": "node convert.mjs",
+    "validate": "node validate.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.80",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "three": "0.170.0"
+  }
+}

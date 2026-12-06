@@ -53,6 +53,7 @@ UnityMMO.VC.db
 Assets/UGUI-Editor/Res/Preview/*
 Assets/UGUI-Editor/Res/Preview.meta
 .vscode/settings.json
+.cache/
 Assets/AssetBundleRes/*
 Assets/AssetBundleRes.meta
 Assets/LuaFramework/*

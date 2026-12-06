@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111c" />
+  <title>UnityMMO Offline</title>
+  <link rel="stylesheet" href="/Web/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/Web/node_modules/three/build/three.module.js",
+        "three/addons/": "/Web/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="app">
+    <canvas id="game-canvas" aria-label="UnityMMO offline game world"></canvas>
+
+    <section id="loading-screen" class="screen">
+      <div class="loading-mark">UM</div>
+      <h1>UnityMMO <span>Offline</span></h1>
+      <p id="loading-label">Preparing the realm...</p>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <small>Loading local GLB models</small>
+    </section>
+
+    <section id="start-screen" class="screen hidden">
+      <div class="start-panel">
+        <div class="eyebrow">A standalone browser demo</div>
+        <h1>UnityMMO <span>Offline</span></h1>
+        <p class="lead">Explore the arena, battle monsters, and talk to locals. Everything runs locally in your browser.</p>
+
+        <h2>Choose your adventurer</h2>
+        <div class="character-grid">
+          <button class="character-card selected" data-character="male">
+            <span class="character-rune male">K</span>
+            <strong>Kael</strong>
+            <small>Vanguard · Boy model</small>
+          </button>
+          <button class="character-card" data-character="female">
+            <span class="character-rune female">L</span>
+            <strong>Lyra</strong>
+            <small>Arcanist · Girl model</small>
+          </button>
+        </div>
+
+        <button id="enter-world" class="primary-button">Enter the world</button>
+        <div class="start-features">
+          <span>17 converted GLBs</span>
+          <span>205 animations</span>
+          <span>No server required</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="hud" class="hidden">
+      <div class="player-frame">
+        <div class="portrait" id="player-portrait">K</div>
+        <div class="player-info">
+          <div class="player-name"><strong id="player-name">Kael</strong><span>Lv. 1</span></div>
+          <div class="bar health"><div id="player-health-fill"></div><span id="player-health-text">100 / 100</span></div>
+          <div class="bar experience"><div id="player-xp-fill"></div></div>
+        </div>
+      </div>
+
+      <div id="target-frame" class="target-frame hidden">
+        <div class="target-heading"><span id="target-name">Monster</span><small id="target-level">Lv. 1</small></div>
+        <div class="bar target-health"><div id="target-health-fill"></div></div>
+      </div>
+
+      <div class="minimap-panel">
+        <canvas id="minimap" width="180" height="180"></canvas>
+        <span>Western Reach</span>
+      </div>
+
+      <div id="world-labels"></div>
+      <div id="damage-layer"></div>
+      <div id="crosshair">+</div>
+
+      <div id="interaction-prompt" class="hidden"><kbd>E</kbd><span>Talk</span></div>
+      <div id="toast" class="hidden"></div>
+      <div id="damage-vignette"></div>
+
+      <div class="controls-panel">
+        <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Move</span></div>
+        <div><kbd>Shift</kbd><span>Sprint</span></div>
+        <div><kbd>Space</kbd><span>Jump</span></div>
+        <div><kbd>LMB</kbd><span>Attack</span></div>
+        <div><kbd>E</kbd><span>Interact</span></div>
+        <div><kbd>Esc</kbd><span>Release mouse</span></div>
+      </div>
+
+      <div class="action-bar">
+        <div class="action-slot"><kbd>1</kbd><span>Strike</span></div>
+        <div class="action-slot"><kbd>2</kbd><span>Cleave</span></div>
+        <div class="action-slot"><kbd>3</kbd><span>Finisher</span></div>
+        <div class="action-slot muted"><kbd>Q</kbd><span>Potion</span></div>
+      </div>
+
+      <div id="mouse-hint" class="mouse-hint">Click the world to capture your mouse</div>
+
+      <div id="dialog" class="dialog hidden">
+        <div class="dialog-portrait">NPC</div>
+        <div>
+          <strong id="dialog-name">Villager</strong>
+          <p id="dialog-text"></p>
+          <small>Press <kbd>E</kbd> or click to close</small>
+        </div>
+      </div>
+
+      <div id="death-screen" class="screen hidden">
+        <div class="death-panel">
+          <div class="eyebrow">You have fallen</div>
+          <h2>The realm remembers</h2>
+          <p>Your adventure is not over. Return to the Western Reach and try again.</p>
+          <button id="respawn-button" class="primary-button">Respawn</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/Web/src/main.js"></script>
+</body>
+</html>
