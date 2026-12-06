@@ -5,7 +5,7 @@ Generated from `liuhaopen/UnityMMO-Resource` at commit
 
 - Models: 17
 - Embedded animation clips: 205
-- Total size: 42.2 MiB
+- Total size: 44.1 MiB
 - Format: glTF 2.0 binary (GLB), Y-up, meters
 
 ## Contents

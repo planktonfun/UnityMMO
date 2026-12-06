@@ -268,15 +268,27 @@ function findTexture(file) {
 async function createTexture(file) {
   const image = await loadImage(file);
   const canvas = createCanvas(image.width, image.height);
-  canvas.getContext('2d').drawImage(image, 0, 0);
+  const context = canvas.getContext('2d');
+
+  // glTF texture coordinates start at the top-left, while the FBX/Three
+  // texture pipeline uses bottom-left coordinates. Flip the source image once
+  // while embedding it so the exported UVs sample the artwork correctly.
+  context.translate(0, image.height);
+  context.scale(1, -1);
+  context.drawImage(image, 0, 0);
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.name = path.basename(file);
   texture.colorSpace = THREE.SRGBColorSpace;
-  texture.flipY = true;
+  texture.flipY = false;
   texture.wrapS = THREE.ClampToEdgeWrapping;
   texture.wrapT = THREE.ClampToEdgeWrapping;
-  return texture;
+
+  return {
+    texture,
+    imageData: canvas.toBuffer('image/png'),
+    mimeType: 'image/png',
+  };
 }
 
 function prepareModel(root, texture) {
@@ -538,6 +550,45 @@ function applyMeterScale(json, binary) {
   }
 }
 
+function embedTexture(json, binary, imageData, mimeType, name) {
+  const paddingBefore = (4 - (binary.length % 4)) % 4;
+  const byteOffset = binary.length + paddingBefore;
+  const nextBinary = Buffer.concat([
+    Buffer.from(binary),
+    Buffer.alloc(paddingBefore),
+    Buffer.from(imageData),
+  ]);
+
+  let bufferViewIndex;
+  const previousImage = json.images?.[0];
+  if (previousImage?.bufferView !== undefined) {
+    const previousViewIndex = previousImage.bufferView;
+    const referencedByAccessor = (json.accessors || []).some(
+      (accessor) => accessor.bufferView === previousViewIndex,
+    );
+    if (!referencedByAccessor) {
+      json.bufferViews[previousViewIndex] = {
+        buffer: 0,
+        byteOffset,
+        byteLength: imageData.length,
+      };
+      bufferViewIndex = previousViewIndex;
+    }
+  }
+
+  if (bufferViewIndex === undefined) {
+    bufferViewIndex = json.bufferViews.length;
+    json.bufferViews.push({
+      buffer: 0,
+      byteOffset,
+      byteLength: imageData.length,
+    });
+  }
+
+  json.images = [{ name, mimeType, bufferView: bufferViewIndex }];
+  return { json, binary: nextBinary };
+}
+
 function writeGlb(json, binary) {
   applyMeterScale(json, binary);
   json.asset.generator = 'UnityMMO FBX to GLB converter (Three.js r170)';
@@ -554,16 +605,17 @@ function writeGlb(json, binary) {
     if (node.extras && Object.keys(node.extras).length === 0) delete node.extras;
   }
 
-  let jsonBuffer = Buffer.from(JSON.stringify(json), 'utf8');
-  jsonBuffer = Buffer.concat([
-    jsonBuffer,
-    Buffer.alloc((4 - (jsonBuffer.length % 4)) % 4, 0x20),
-  ]);
-
   let binaryBuffer = Buffer.from(binary);
   binaryBuffer = Buffer.concat([
     binaryBuffer,
     Buffer.alloc((4 - (binaryBuffer.length % 4)) % 4, 0),
+  ]);
+  if (json.buffers?.[0]) json.buffers[0].byteLength = binaryBuffer.length;
+
+  let jsonBuffer = Buffer.from(JSON.stringify(json), 'utf8');
+  jsonBuffer = Buffer.concat([
+    jsonBuffer,
+    Buffer.alloc((4 - (jsonBuffer.length % 4)) % 4, 0x20),
   ]);
 
   const totalLength = 12 + 8 + jsonBuffer.length + 8 + binaryBuffer.length;
@@ -589,7 +641,7 @@ async function convertSpec(spec, args) {
   console.log(`Converting ${spec.id}...`);
   const baseRoot = parseFbx(spec.source);
   const textureFile = findTexture(spec.source);
-  const texture = await createTexture(textureFile);
+  const { texture, imageData, mimeType } = await createTexture(textureFile);
   prepareModel(baseRoot, texture);
 
   const { clips, sourceFiles, droppedTracks } = loadAnimations(spec, baseRoot);
@@ -606,7 +658,14 @@ async function convertSpec(spec, args) {
   });
 
   const { json, binary } = readGlb(exported);
-  const outputBuffer = writeGlb(json, binary);
+  const embedded = embedTexture(
+    json,
+    binary,
+    imageData,
+    mimeType,
+    path.basename(textureFile).replace(/\.[^.]+$/, '.png'),
+  );
+  const outputBuffer = writeGlb(embedded.json, embedded.binary);
   const outputFile = path.join(args.output, spec.category, `${spec.id}.glb`);
   fs.mkdirSync(path.dirname(outputFile), { recursive: true });
   fs.writeFileSync(outputFile, outputBuffer);
@@ -629,6 +688,11 @@ async function convertSpec(spec, args) {
     file: path.relative(args.output, outputFile).split(path.sep).join('/'),
     source: path.relative(args.source, spec.source).split(path.sep).join('/'),
     texture: path.relative(args.source, textureFile).split(path.sep).join('/'),
+    embeddedTexture: {
+      name: path.basename(textureFile).replace(/\.[^.]+$/, '.png'),
+      mimeType,
+      bytes: imageData.length,
+    },
     animationNote: spec.animationNote,
     animationSources: sourceFiles.map((file) =>
       path.relative(args.source, file).split(path.sep).join('/'),

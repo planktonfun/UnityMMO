@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:53:06.654Z",
+  "generatedAt": "2026-12-06T13:46:47.422Z",
   "generator": "Tools/ConvertUnityModels/convert.mjs",
   "sourceRepository": "https://github.com/liuhaopen/UnityMMO-Resource.git",
   "sourceCommit": "4cff5019fb05532a15d2e21c8dbeb18feb6bd9d2",
@@ -15,6 +15,11 @@
       "file": "role/body/body_1100.glb",
       "source": "Assets/AssetBundleRes/role/body/body_1100/model_body_1100.FBX",
       "texture": "Assets/AssetBundleRes/role/body/body_1100/model_body_1100.jpg",
+      "embeddedTexture": {
+        "name": "model_body_1100.png",
+        "mimeType": "image/png",
+        "bytes": 128517
+      },
       "animationNote": "Shared boy animation set (model_clothe_1100)",
       "animationSources": [
         "Assets/AssetBundleRes/role/action/action_boy/model_clothe_1100@attack.FBX",
@@ -91,8 +96,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 525,
-      "bytes": 9441580,
-      "sha256": "57d8c9c828deb2b2c8103344fce2131a424fd4fe86894ef3b5521afaf2d68409",
+      "bytes": 9570132,
+      "sha256": "e15d06ce8c69a322c2cc9292a7bcf7f2279ba4ce56f47e103172677c88503322",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -104,6 +109,11 @@
       "file": "role/body/body_1101.glb",
       "source": "Assets/AssetBundleRes/role/body/body_1101/model_body_1101.FBX",
       "texture": "Assets/AssetBundleRes/role/body/body_1101/model_body_1101.jpg",
+      "embeddedTexture": {
+        "name": "model_body_1101.png",
+        "mimeType": "image/png",
+        "bytes": 126346
+      },
       "animationNote": "Shared boy animation set (model_clothe_1100)",
       "animationSources": [
         "Assets/AssetBundleRes/role/action/action_boy/model_clothe_1100@attack.FBX",
@@ -180,8 +190,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3255,
-      "bytes": 5911104,
-      "sha256": "a693a22bc886636499d9897d6251bc0342c9f2121fbd8e9fe8f9ff6eabc5bbcf",
+      "bytes": 6037484,
+      "sha256": "97923557894f3837c9ba43dd70b9963f91a2d2723b18b191f2f5e9cdea3d4ec6",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -193,6 +203,11 @@
       "file": "role/body/body_1200.glb",
       "source": "Assets/AssetBundleRes/role/body/body_1200/model_body_1200.FBX",
       "texture": "Assets/AssetBundleRes/role/body/body_1200/model_body_1200.jpg",
+      "embeddedTexture": {
+        "name": "model_body_1200.png",
+        "mimeType": "image/png",
+        "bytes": 120746
+      },
       "animationNote": "Shared girl animation set (model_clothe_1200)",
       "animationSources": [
         "Assets/AssetBundleRes/role/action/action_girl/model_clothe_1200@attack.FBX",
@@ -269,8 +284,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3,
-      "bytes": 10342756,
-      "sha256": "3a238e127f2b2790d132dea0f646e18ec8604140c1acaef4e0744dee987a3290",
+      "bytes": 10463536,
+      "sha256": "4959d8ea515f23e9e5b1a0fcd3badbd8c85016ff7d5d4c456671f6e3ed75e170",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -282,6 +297,11 @@
       "file": "role/body/body_1201.glb",
       "source": "Assets/AssetBundleRes/role/body/body_1201/model_body_1201.FBX",
       "texture": "Assets/AssetBundleRes/role/body/body_1201/model_body_1201.jpg",
+      "embeddedTexture": {
+        "name": "model_body_1201.png",
+        "mimeType": "image/png",
+        "bytes": 126546
+      },
       "animationNote": "Shared girl animation set (model_clothe_1200)",
       "animationSources": [
         "Assets/AssetBundleRes/role/action/action_girl/model_clothe_1200@attack.FBX",
@@ -358,8 +378,8 @@
         "skill8"
       ],
       "droppedAnimationTracks": 3258,
-      "bytes": 6125080,
-      "sha256": "126c9e48c41e38c90bfbc5a499ad19570edb1d2ea5753aa59bde72f04fe588ae",
+      "bytes": 6251660,
+      "sha256": "7b1a8d3b700c98d8b44ee6b9ccfe20242562e14d699bb96be6909f17855eb2a1",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -371,6 +391,11 @@
       "file": "role/hair/hair_1100.glb",
       "source": "Assets/AssetBundleRes/role/hair/hair_1100/model_hair_1100.FBX",
       "texture": "Assets/AssetBundleRes/role/hair/hair_1100/model_hair_1100.jpg",
+      "embeddedTexture": {
+        "name": "model_hair_1100.png",
+        "mimeType": "image/png",
+        "bytes": 104882
+      },
       "animationNote": "Hair animation set",
       "animationSources": [
         "Assets/AssetBundleRes/role/hair/hair_1100/action/model_head_1100@idle.FBX",
@@ -385,8 +410,8 @@
         "show"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 333652,
-      "sha256": "eed4e52f079f8b04f4eac9f0e8c90db42daf6c493cad7fb70fc5e997111bf73a",
+      "bytes": 438568,
+      "sha256": "f2efcebc658e88484ddfead2e8bdf8b963e9e4ddd5f54ca9edf29c4526271ec5",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -398,12 +423,17 @@
       "file": "role/hair/hair_1101.glb",
       "source": "Assets/AssetBundleRes/role/hair/hair_1101/model_hair_1101.FBX",
       "texture": "Assets/AssetBundleRes/role/hair/hair_1101/model_hair_1101.jpg",
+      "embeddedTexture": {
+        "name": "model_hair_1101.png",
+        "mimeType": "image/png",
+        "bytes": 85427
+      },
       "animationNote": "No matching hair animation files in the source repository",
       "animationSources": [],
       "animations": [],
       "droppedAnimationTracks": 0,
-      "bytes": 75048,
-      "sha256": "f6eb40652878a869872959235351b0ec49b74aec857d1ef26869a84731696b88",
+      "bytes": 160508,
+      "sha256": "76fba90825a1357e8f0fa4eb4f0e60735cbe9bb4db5797767b51329382e32187",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -415,6 +445,11 @@
       "file": "role/hair/hair_1200.glb",
       "source": "Assets/AssetBundleRes/role/hair/hair_1200/model_hair_1200.FBX",
       "texture": "Assets/AssetBundleRes/role/hair/hair_1200/model_hair_1200.jpg",
+      "embeddedTexture": {
+        "name": "model_hair_1200.png",
+        "mimeType": "image/png",
+        "bytes": 95517
+      },
       "animationNote": "Hair animation set",
       "animationSources": [
         "Assets/AssetBundleRes/role/hair/hair_1200/action/model_head_1200@idle.FBX",
@@ -429,8 +464,8 @@
         "show"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 284024,
-      "sha256": "16e0f6e8725e4efa7ebf6460078560497aa52f6363ba84188db3eb88e84a7cf1",
+      "bytes": 379572,
+      "sha256": "8705b0098b108dd573007577675fb2ffa8d21c2f8034989b1fc9a0f65275a505",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -442,12 +477,17 @@
       "file": "role/hair/hair_1201.glb",
       "source": "Assets/AssetBundleRes/role/hair/hair_1201/model_hair_1201.FBX",
       "texture": "Assets/AssetBundleRes/role/hair/hair_1201/model_hair_1201.jpg",
+      "embeddedTexture": {
+        "name": "model_hair_1201.png",
+        "mimeType": "image/png",
+        "bytes": 112673
+      },
       "animationNote": "No matching hair animation files in the source repository",
       "animationSources": [],
       "animations": [],
       "droppedAnimationTracks": 0,
-      "bytes": 115496,
-      "sha256": "ecfd2f80e6cd33d619bc99ca7c7982dfc83e914e5a308f998460165dbb0f32e0",
+      "bytes": 228204,
+      "sha256": "05bcf9327c3ca06da8a02e2e2b484cee1f03dd133a1dcb205f0215dd4f09812e",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -459,6 +499,11 @@
       "file": "monster/monster_2000.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2000/model_clothe_2000.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2000/model_clothe_2000.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2000.png",
+        "mimeType": "image/png",
+        "bytes": 119120
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2000/action/model_clothe_2000@attack.FBX",
@@ -481,8 +526,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1210464,
-      "sha256": "e0dbd1723d4b345dba8f76ba58934a32e5f603ead6dc6d61e613678c703e64d2",
+      "bytes": 1329620,
+      "sha256": "9e807465666fce9d85d5f41778c4f036f38d0f6c1f57d7141a4a571b39e9abe6",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -494,6 +539,11 @@
       "file": "monster/monster_2001.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2001/model_clothe_2001.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2001/model_clothe_2001.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2001.png",
+        "mimeType": "image/png",
+        "bytes": 24741
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2001/action/model_clothe_10020003@attack.FBX",
@@ -516,8 +566,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 420460,
-      "sha256": "dd6f9908e9c21e1787ae2551f9e9ac446f19b3d86349b05acaac2b2791c20a98",
+      "bytes": 445240,
+      "sha256": "79ad130f761a81d3e74e8fff72aa11a5cf836db6d2f7a97a888e84748843cc8b",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -529,6 +579,11 @@
       "file": "monster/monster_2002.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2002/model_clothe_2002.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2002/model_clothe_2002.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2002.png",
+        "mimeType": "image/png",
+        "bytes": 121874
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2002/action/model_clothe_10050103@attack.FBX",
@@ -551,8 +606,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1064508,
-      "sha256": "fff703f00faef50d33f11ec75a33d03ab94a8876ac2ab13bbf64fa261562d6c7",
+      "bytes": 1186420,
+      "sha256": "a2a0c97b3382ffde450950fdca4893d59883bc0871c33caeaccd4447d21908d4",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -564,6 +619,11 @@
       "file": "monster/monster_2003.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2003/model_clothe_2003.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2003/model_clothe_2003.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2003.png",
+        "mimeType": "image/png",
+        "bytes": 142119
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2003/action/model_clothe_10010001@attack.FBX",
@@ -586,8 +646,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 2315052,
-      "sha256": "fb694385b879a2d56f93720b4f141501e6e6703e5f0aca56b16b98afe64951f5",
+      "bytes": 2457208,
+      "sha256": "c9a2f3291352e7c18731fc2be6b4cd8f504f8e9a2ffb95fb2b44a5986f285384",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -599,6 +659,11 @@
       "file": "monster/monster_2004.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2004/model_clothe_2004.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2004/model_clothe_2004.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2004.png",
+        "mimeType": "image/png",
+        "bytes": 124020
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2004/action/model_clothe_10070105@attack.FBX",
@@ -621,8 +686,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1299812,
-      "sha256": "d3692343b4b93973355afd8cbe97384e5c93e84c4ef559f387f915fd99a19d43",
+      "bytes": 1423868,
+      "sha256": "2e36d018cc4a9b027e0df8783ca5346f758c894526f254c265037c611e0208c1",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -634,6 +699,11 @@
       "file": "monster/monster_2005.glb",
       "source": "Assets/AssetBundleRes/monster/monster_2005/model_clothe_2005.FBX",
       "texture": "Assets/AssetBundleRes/monster/monster_2005/model_clothe_2005.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_2005.png",
+        "mimeType": "image/png",
+        "bytes": 148105
+      },
       "animationNote": "Monster animation set",
       "animationSources": [
         "Assets/AssetBundleRes/monster/monster_2005/action/model_clothe_406101@attack.FBX",
@@ -656,8 +726,8 @@
         "run"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 2439008,
-      "sha256": "1c76ef2d5a324bbc59adac5f7df353453991bcec88691d8d564ad34db19172d6",
+      "bytes": 2587148,
+      "sha256": "8ef62eb2bdfd3bef959ea2ca7d474b06ccd6688a7e89083d119824dd0368866b",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -669,6 +739,11 @@
       "file": "npc/npc_3000.glb",
       "source": "Assets/AssetBundleRes/npc/npc_3000/model_clothe_3000.FBX",
       "texture": "Assets/AssetBundleRes/npc/npc_3000/model_clothe_3000.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_3000.png",
+        "mimeType": "image/png",
+        "bytes": 122935
+      },
       "animationNote": "NPC animation set",
       "animationSources": [
         "Assets/AssetBundleRes/npc/npc_3000/action/model_clothe_100102@casual1.FBX",
@@ -681,8 +756,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 1051504,
-      "sha256": "e62351aa2ad3743ed4f2785ef65a2d018b1758ecb00968aa187e1bcb18231666",
+      "bytes": 1174472,
+      "sha256": "b666fc04345a318fe6fb000071cd80618f8b14c4e5d34f3ebd8cd0a9fa0ebfcf",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -694,6 +769,11 @@
       "file": "npc/npc_3001.glb",
       "source": "Assets/AssetBundleRes/npc/npc_3001/model_clothe_3001.FBX",
       "texture": "Assets/AssetBundleRes/npc/npc_3001/model_clothe_3001.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_3001.png",
+        "mimeType": "image/png",
+        "bytes": 123718
+      },
       "animationNote": "NPC animation set",
       "animationSources": [
         "Assets/AssetBundleRes/npc/npc_3001/action/model_clothe_100103@casual1.FBX",
@@ -706,8 +786,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 0,
-      "bytes": 759092,
-      "sha256": "ea9476bb02f365978bcf9562f5c3b15fdf9ec15095573e1ccf978158b1d73601",
+      "bytes": 882848,
+      "sha256": "02025bfe4cd4b5fc948aba0ec4e1191dcff90a66a76ed365e0f2922795be19b2",
       "validation": {
         "errors": 0,
         "warnings": 0,
@@ -719,6 +799,11 @@
       "file": "npc/npc_3002.glb",
       "source": "Assets/AssetBundleRes/npc/npc_3002/model_clothe_3002.FBX",
       "texture": "Assets/AssetBundleRes/npc/npc_3002/model_clothe_3002.jpg",
+      "embeddedTexture": {
+        "name": "model_clothe_3002.png",
+        "mimeType": "image/png",
+        "bytes": 112175
+      },
       "animationNote": "NPC animation set",
       "animationSources": [
         "Assets/AssetBundleRes/npc/npc_3002/action/model_clothe_100205@casual1.FBX",
@@ -731,8 +816,8 @@
         "idle"
       ],
       "droppedAnimationTracks": 21,
-      "bytes": 1111516,
-      "sha256": "034d70330c95d0d1fb3013c5de6ef2c87974117d1dab8e3a7f0bfbbfd960df50",
+      "bytes": 1223724,
+      "sha256": "3b3e87917eaac4e4300b2d0763120cc62ea30c27f5ec204fad28b6d62e78018a",
       "validation": {
         "errors": 0,
         "warnings": 0,

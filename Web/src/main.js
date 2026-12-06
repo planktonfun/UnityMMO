@@ -302,7 +302,7 @@ function updatePlayer(dt) {
   const inputX = (keys.has('KeyD') ? 1 : 0) - (keys.has('KeyA') ? 1 : 0);
   const inputZ = (keys.has('KeyW') ? 1 : 0) - (keys.has('KeyS') ? 1 : 0);
   const forward = new THREE.Vector3(Math.sin(cameraYaw), 0, Math.cos(cameraYaw));
-  const right = new THREE.Vector3(Math.cos(cameraYaw), 0, -Math.sin(cameraYaw));
+  const right = new THREE.Vector3(-Math.cos(cameraYaw), 0, Math.sin(cameraYaw));
   const movement = forward.multiplyScalar(inputZ).add(right.multiplyScalar(inputX));
   const moving = movement.lengthSq() > 0.001 && !hud.dialogOpen;
   const sprinting = keys.has('ShiftLeft') || keys.has('ShiftRight');
